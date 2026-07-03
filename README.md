@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Sistema de Quiz Interativo
 
 Um sistema completo de quiz com autenticação, 4 categorias diferentes e responsividade total em todos os dispositivos.
@@ -218,3 +219,6 @@ Dados salvos em `localStorage`:
 **Versão:** 2.0  
 **Data:** 15 de Dezembro de 2025  
 **Licença:** Código aberto
+=======
+# cloude
+>>>>>>> ecfaa7c1172d66a67ac70be8c95013e877e19660
